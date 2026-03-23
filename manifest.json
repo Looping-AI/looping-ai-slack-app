@@ -1,0 +1,88 @@
+{
+    "display_information": {
+        "name": "Looping AI (T)",
+        "description": "Make progress inevitable, in Slack. (Test App)",
+        "background_color": "#004492",
+        "long_description": "Looping AI helps teams make steady progress inside Slack.\r\nInstead of adding another tool, Looping AI works where your team already collaborates. It nudges the right people at the right time, keeps work moving forward, and compounds small steps into meaningful outcomes.\r\n\r\nBuilt for modern teams, Looping AI is your progress engine in Slack, helping ideas turn into action, and action into results."
+    },
+    "features": {
+        "app_home": {
+            "home_tab_enabled": false,
+            "messages_tab_enabled": true,
+            "messages_tab_read_only_enabled": false
+        },
+        "bot_user": {
+            "display_name": "Looping AI",
+            "always_online": true
+        },
+        "assistant_view": {
+            "assistant_description": "Looping AI can help you with:\r\n- Admin Workspace Management;\r\n- Team Member Actions;",
+            "suggested_prompts": []
+        }
+    },
+    "oauth_config": {
+        "scopes": {
+            "bot": [
+                "app_mentions:read",
+                "assistant:write",
+                "channels:history",
+                "channels:read",
+                "chat:write",
+                "chat:write.customize",
+                "commands",
+                "files:write",
+                "groups:history",
+                "groups:read",
+                "groups:write",
+                "im:history",
+                "im:read",
+                "im:write",
+                "lists:read",
+                "lists:write",
+                "mpim:history",
+                "mpim:read",
+                "mpim:write",
+                "reactions:read",
+                "reactions:write",
+                "team:read",
+                "users:read"
+            ]
+        },
+        "pkce_enabled": false
+    },
+    "settings": {
+        "event_subscriptions": {
+            "request_url": "https://sleeplike-nonvalorously-alix.ngrok-free.dev/webhook/slack/?canisterId=t63gs-up777-77776-aaaba-cai",
+            "bot_events": [
+                "app_home_opened",
+                "app_mention",
+                "app_uninstalled",
+                "assistant_thread_context_changed",
+                "assistant_thread_started",
+                "channel_history_changed",
+                "email_domain_changed",
+                "group_history_changed",
+                "im_history_changed",
+                "member_joined_channel",
+                "member_left_channel",
+                "message.channels",
+                "message.groups",
+                "message.im",
+                "message.mpim",
+                "profile_opened",
+                "reaction_added",
+                "reaction_removed",
+                "team_access_granted",
+                "team_access_revoked",
+                "team_domain_change",
+                "team_join",
+                "team_rename",
+                "tokens_revoked",
+                "user_connection"
+            ]
+        },
+        "org_deploy_enabled": false,
+        "socket_mode_enabled": false,
+        "token_rotation_enabled": false
+    }
+}
